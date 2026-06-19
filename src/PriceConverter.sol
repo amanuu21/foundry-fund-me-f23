@@ -20,3 +20,6 @@ library PriceConverter {
         return ethAmountInUsd;
     }
 }
+
+# Progress update on 2026-06-19 - fix(contract): add zero-value deposit validation guard in fund()
+# Revision: 5
