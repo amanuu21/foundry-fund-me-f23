@@ -7,3 +7,6 @@ remappings = [
 ]
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
 ffi = true
+
+# Progress update on 2026-06-21 - chore: update foundry-dev dependency pins in foundry.toml
+# Revision: 8
