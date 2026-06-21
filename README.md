@@ -64,3 +64,6 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+
+# Progress update on 2026-06-21 - docs: document local Anvil node setup and deployment instructions
+# Revision: 7
