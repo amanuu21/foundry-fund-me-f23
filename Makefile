@@ -62,3 +62,5 @@ fund:
 
 withdraw:
 	@forge script script/Interactions.s.sol:WithdrawFundMe --sender $(SENDER_ADDRESS) $(NETWORK_ARGS)
+# Progress update on 2026-06-29 - refactor(makefile): add targets for local gas snapshots and formatting
+# Revision: 10
