@@ -7,3 +7,6 @@
 
 # Progress update on 2026-07-15 - feat(contract): optimize withdraw function gas using custom errors (iter 3)
 # Revision: 21
+
+# Progress update on 2026-07-20 - feat(contract): optimize withdraw function gas using custom errors (iter 4)
+# Revision: 31
