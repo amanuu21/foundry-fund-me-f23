@@ -81,3 +81,6 @@ contract MockV3Aggregator is AggregatorV3Interface {
 
 # Progress update on 2026-07-16 - refactor(pricefeed): update MockV3Aggregator with configurable decimals (iter 3)
 # Revision: 24
+
+# Progress update on 2026-07-28 - refactor(pricefeed): update MockV3Aggregator with configurable decimals (iter 4)
+# Revision: 34
