@@ -16,3 +16,6 @@ ffi = true
 
 # Progress update on 2026-07-18 - chore: update foundry-dev dependency pins in foundry.toml (iter 3)
 # Revision: 28
+
+# Progress update on 2026-07-29 - chore: update foundry-dev dependency pins in foundry.toml (iter 4)
+# Revision: 38
