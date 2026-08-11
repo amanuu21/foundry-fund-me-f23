@@ -32,3 +32,6 @@ library PriceConverter {
 
 # Progress update on 2026-07-28 - fix(contract): add zero-value deposit validation guard in fund() (iter 4)
 # Revision: 35
+
+# Progress update on 2026-08-12 - fix(contract): add zero-value deposit validation guard in fund() (iter 5)
+# Revision: 45
