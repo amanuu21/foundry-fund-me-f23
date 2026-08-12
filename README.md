@@ -76,3 +76,6 @@ $ cast --help
 
 # Progress update on 2026-07-29 - docs: document local Anvil node setup and deployment instructions (iter 4)
 # Revision: 37
+
+# Progress update on 2026-08-13 - docs: document local Anvil node setup and deployment instructions (iter 5)
+# Revision: 47
